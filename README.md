@@ -11,3 +11,7 @@ A simple Python command-line calculator that performs basic arithmetic operation
 ## How to Run
 ```bash
 python main.py
+```
+--------
+
+😊 --> ⭐
